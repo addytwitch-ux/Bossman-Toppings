@@ -6,7 +6,7 @@ Customize and Display the consumables YOU want to track
 
 
 
-
+<br> <br> <br>
 Search your consumables in the Auction House with a simple click
 
 <img width="628" height="858" alt="2" src="https://github.com/user-attachments/assets/89e5cbd9-a293-4161-9705-7bbd75139345" />
@@ -14,7 +14,7 @@ Search your consumables in the Auction House with a simple click
 
 
 
-
+<br><br><br>
 Click the Icons to buff up, once buffed they disappear
  (glow as a reminder during Readychecks)
 
@@ -23,7 +23,7 @@ Click the Icons to buff up, once buffed they disappear
 
 
 
-
+<br><br><br>
 Customizable - add, update or remove consumables
 
 <img width="842" height="527" alt="3" src="https://github.com/user-attachments/assets/ef07a2bd-0084-4aba-a0b5-67056a308a8b" />
@@ -31,7 +31,7 @@ Customizable - add, update or remove consumables
 
 
 
-
+<br><br><br>
 Functions:
 
 - Customize your tracked consumables with profiles
