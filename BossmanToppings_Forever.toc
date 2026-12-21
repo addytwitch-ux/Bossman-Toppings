@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Bossman Toppings
+## Notes: Select and track your raid flasks, elixirs, food, potions, runes, and weapon buffs.
+## Author: Bossman
+## Version: 1.0.42
+## SavedVariables: ElementalShamanConsumesDB
+
+BossmanToppings.lua
